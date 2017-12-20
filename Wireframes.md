@@ -1,10 +1,10 @@
 # Session Form
-![session form](https://imgur.com/a/iZnRf)
+![session form](https://i.imgur.com/a/iZnRf.png)
 # Navbar / Search forms
-![navbar and search](https://imgur.com/dg4uJx7)
+![navbar and search](https://i.imgur.com/dg4uJx7.png)
 # Song show page 
-![song show page](https://imgur.com/zbLfPDF)
+![song show page](https://i.imgur.com/zbLfPDF.png)
 # User show page
-![user show page](https://imgur.com/Zo12W4o)
+![user show page](https://i.imgur.com/Zo12W4o.png)
 # Upload song page
-![upload song page](https://imgur.com/Feih8Co)
+![upload song page](https://i.imgur.com/Feih8Co.png)
