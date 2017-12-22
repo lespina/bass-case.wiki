@@ -25,5 +25,5 @@
 * `DELETE /api/songs/:id` - remove a song
 
 ### `comments`
-* POST /api/comments - create a comment
-* DELETE /api/comments/:id - delete a comment
+* `POST /api/comments` - create a comment
+* `DELETE /api/comments/:id` - delete a comment
