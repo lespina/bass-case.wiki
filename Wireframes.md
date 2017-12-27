@@ -5,7 +5,7 @@
 # Navbar / Search forms
 ![navbar and search](https://i.imgur.com/dg4uJx7.png)
 # Playbar (with general song#show frame)
-![playbar](https://imgur.com/a/Nie6f)
+![playbar](https://i.imgur.com/qP1aYBd.png)
 # Song show page 
 ![song show page](https://i.imgur.com/LUWe10y.png)
 # User show page
