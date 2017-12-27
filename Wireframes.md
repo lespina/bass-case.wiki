@@ -5,7 +5,7 @@
 # Navbar / Search forms
 ![navbar and search](https://i.imgur.com/dg4uJx7.png)
 # Song show page 
-![song show page](https://i.imgur.com/zbLfPDF.png)
+![song show page](https://i.imgur.com/LUWe10y.png)
 # User show page
 ![user show page](https://i.imgur.com/Zo12W4o.png)
 # Upload song page
