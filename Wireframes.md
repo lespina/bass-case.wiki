@@ -1,5 +1,7 @@
 # Session Form
 ![session form](https://i.imgur.com/LwvZfnn.png)
+# Stream
+![stream page](https://i.imgur.com/2U1cRzy.png)
 # Navbar / Search forms
 ![navbar and search](https://i.imgur.com/dg4uJx7.png)
 # Song show page 
