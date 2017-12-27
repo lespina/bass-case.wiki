@@ -1,1 +1,1 @@
-Welcome to the SoundCloud-Clone wiki!
+Welcome to the bass-case wiki!
