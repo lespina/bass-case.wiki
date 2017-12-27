@@ -4,6 +4,8 @@
 ![stream page](https://i.imgur.com/2U1cRzy.png)
 # Navbar / Search forms
 ![navbar and search](https://i.imgur.com/dg4uJx7.png)
+# Playbar (with general song#show frame)
+![playbar](https://imgur.com/a/Nie6f)
 # Song show page 
 ![song show page](https://i.imgur.com/LUWe10y.png)
 # User show page
