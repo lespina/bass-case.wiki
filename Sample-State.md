@@ -101,11 +101,12 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
           songId: 2,
           progress: 75, //percent out of 100
           playback: false,
+          songQueue: [1, 3, 2,...] //list of song ids to be played in succession
         },
       },
 
       errors: {
-        //TODO: implement later
+        session: []
       },
 
       session: {
