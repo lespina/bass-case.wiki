@@ -113,6 +113,6 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
       },
 
       session: {
-        currentUser: { id: 11 }
+        currentUser: { id: 11, username: "hermione_granger" }
       }
     }
