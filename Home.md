@@ -2,7 +2,7 @@ Welcome to the bass-case wiki!
 
 # BassCase Proposal
 
-[BassCase Heroku](https://dashboard.heroku.com/apps/bass-case/settings)
+[BassCase Heroku](https://bass-case.herokuapp.com/)
 
 + [MVP List](MVP-list)
 + [Schema](Schema)
