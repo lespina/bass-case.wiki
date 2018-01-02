@@ -6,25 +6,28 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
           1: {
             id: 1,
             title: "Yellow Submarine",
-            imgUrl: "(...)",
+            image: (...), //paperclip attachment
+            audio: (...), //paperclip attachment
             artistId: 11,
-            commentId: [45, 47, 48],
+            commentIds: [45, 47, 48],
           },
 
           2: {
             id: 2,
             title: "Mindshift",
-            imgUrl: "(...)",
+            image: (...), //paperclip attachment
+            audio: (...), //paperclip attachment
             artistId: 10,
-            commentId: [44, 46],
+            commentIds: [44, 46],
           },
 
           3: {
             id: 3,
             title: "Dear Prudence",
-            imgUrl: "(...)",
+            image: (...), //paperclip attachment
+            audio: (...), //paperclip attachment
             artistId: 11,
-            commentId: [],
+            commentIds: [],
           },
 
         }
@@ -110,10 +113,6 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
       },
 
       session: {
-        id: 11,
-        username: "hermione_granger",
-        profileImgUrl: "(...)",
-        profileBannerUrl: "(...)",
-        songIds: [1, 3],
+        currentUser: { id: 11 }
       }
     }
