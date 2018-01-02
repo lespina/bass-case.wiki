@@ -8,7 +8,7 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             title: "Yellow Submarine",
             image: (...), //paperclip attachment
             audio: (...), //paperclip attachment
-            artistId: 11,
+            userId: 11,
             commentIds: [45, 47, 48],
           },
 
@@ -17,7 +17,7 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             title: "Mindshift",
             image: (...), //paperclip attachment
             audio: (...), //paperclip attachment
-            artistId: 10,
+            userId: 10,
             commentIds: [44, 46],
           },
 
@@ -26,7 +26,7 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             title: "Dear Prudence",
             image: (...), //paperclip attachment
             audio: (...), //paperclip attachment
-            artistId: 11,
+            userId: 11,
             commentIds: [],
           },
 
@@ -65,8 +65,8 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             id: 10,
             username: "harry_potter",
             location: "London, UK",
-            profileImgUrl: "(...)",
-            profileBannerUrl: "(...)",
+            profileImage: "(...)", //paperclip attachment
+            profileBanner: "(...)", //paperclip attachment (image)
             songIds: [2],
           },
 
@@ -74,8 +74,8 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             id: 11,
             username: "hermione_granger",
             location: "London, UK",
-            profileImgUrl: "(...)",
-            profileBannerUrl: "(...)",
+            profileImage: "(...)", //paperclip attachment
+            profileBanner: "(...)", //paperclip attachment
             songIds: [1, 3],
           },
 
@@ -83,8 +83,8 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             id: 12,
             username: "ron_weasley",
             location: "London, UK",
-            profileImgUrl: "(...)",
-            profileBannerUrl: "(...)",
+            profileImage: "(...)", //paperclip attachment
+            profileBanner: "(...)", //paperclip attachment
             songIds: [],
           },
 
@@ -92,8 +92,8 @@ NB: This file includes only what is strictly necessary for the 4 required MVP fe
             id: 13,
             username: "dobby",
             location: "London, UK",
-            profileImgUrl: "(...)",
-            profileBannerUrl: "(...)",
+            profileImage: "(...)", //paperclip attachment
+            profileBanner: "(...)", //paperclip attachment
             songIds: [],
           },
         }
